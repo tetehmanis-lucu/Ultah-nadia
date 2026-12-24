@@ -1,4 +1,11 @@
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins&display=swap" rel="stylesheet"><style>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat Ulang Tahun Nadia</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins&display=swap" rel="stylesheet">
+<style>
 body{text-align: center;
   background-color: #ffeef5;
   background-image: radial-gradient(#ffffff 2px, transparent 2px), linear-gradient(180deg, #ffd6e7, #fff0f5);
@@ -41,7 +48,9 @@ img{width: 220px;
   border-radius: 16px;
   margin-top: 24px;}
 </style>
-
+</head>
+<body>
+<div class="kartu">
 <h1>for nadia</h1>
 <p>ada sesuatu buat kamu</p>
 <button onclick="buka()">klik di sini</button>
@@ -61,21 +70,18 @@ img{width: 220px;
 
 <div id="surat" style="display: none;">
   <h3>buat nadia,</h3>
-  <p>
-    Tulis surat panjang kamu di sini. Boleh banyak kalimat,
-    boleh cerita dari pertama kenal, boleh doa-doa.
-    Ini contoh aja, nanti kamu ganti pake kata-kata kamu sendiri.
-  </p>
-  <p>
-    Paragraf kedua di sini. Kalau mau ganti paragraf,
-    bikin tag p baru kayak ini.
-  </p>
+    <p>Hai Nadia, selamat ulang tahun yang ke-17. Akhirnya resmi juga ya, sweet seventeen. Rasanya baru kemarin kita ketawa-ketawa nggak jelas, sekarang kamu udah 17 aja.</p>
+<p>Makasih ya udah jadi sahabat yang selalu ada. Yang dengerin ceritaku pas lagi seneng, nemenin pas lagi nggak baik-baik aja, dan nggak pernah bosen sama aku yang kadang nyebelin ini. Punya sahabat kayak kamu itu salah satu hal yang paling aku syukurin.</p>
+<p>Di umur 17 ini, aku doain kamu sehat terus, makin bahagia, dan semua yang kamu pengenin pelan-pelan kesampaian. Semoga tahun ini lebih baik dari tahun kemarin, lebih banyak ketawanya, lebih sedikit capeknya.</p>
+<p>Apa pun nanti, jangan berubah ya. Tetap jadi Nadia yang aku kenal. Dan ingat, kalau dunia lagi berat, kamu selalu punya aku. Selamat ulang tahun, sahabatku.</p>
   <p>- dari aku</p>
 </div>
 </div>
-
+</div>
 <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
 <script>function buka() {
     var pesan = document.getElementById("pesan"); if (pesan.style.display == "block") {pesan.style.display = "none";document.getElementById ("lagu").pause();} else {pesan.style.display = "block"; confetti(); document.getElementById ("lagu").play();}}
     function bukaSurat() {document.getElementById("surat").style.display = "block"; document.getElementById("amplop").style.display = "none"; confetti();}
   </script>
+  </body>
+</html>
