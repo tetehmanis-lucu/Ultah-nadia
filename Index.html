@@ -1,0 +1,81 @@
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins&display=swap" rel="stylesheet"><style>
+body{text-align: center;
+  background-color: #ffeef5;
+  background-image: radial-gradient(#ffffff 2px, transparent 2px), linear-gradient(180deg, #ffd6e7, #fff0f5);
+  background-size: 24px 24px;
+  font-family: 'poppins',sans-serif;
+  padding-top: 50px;
+  }
+h1,h2{font-family: 'dancing script',cursive;
+  font-size: 42px;}
+button{background: #ff6b9d;
+  color: white;
+  border: none;
+  padding: 24px 28px;
+  border-radius: 999px;
+  font-size: 16px;}
+img{width: 220px;
+  border-radius: 16px;
+  margin-top: 10px;}
+#pesan{position: relative;
+  background: white;
+  max-width: 320px;
+  margin: 24px auto;
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);}
+  .pita{position: absolute;
+  top: -30px;
+  right: -20px;
+  width: 90px;
+  transform: rotate(15deg);}
+  #amplop{font-size: 64px;
+  cursor: pointer;
+  margin-top: 24px;}
+  #amplop p{font-size: 14px;
+  margin-top: 4px;}
+  #surat{background: #fff0f5;
+  text-align: left;
+  line-height: 1.7;
+  padding: 20px;
+  border-radius: 16px;
+  margin-top: 24px;}
+</style>
+
+<h1>for nadia</h1>
+<p>ada sesuatu buat kamu</p>
+<button onclick="buka()">klik di sini</button>
+<audio id="lagu" src="https://files.catbox.moe/l5twqd.mp3"></audio>
+
+<div id="pesan" style="display:none">
+  <img class="pita" src="https://files.catbox.moe/0wu4ty.png">
+ <h2>happy birthday nadia!</h2>
+  <img src="https://files.catbox.moe/jaalzw.jpg">
+  <img src="https://files.catbox.moe/jaalzw.jpg">
+  <img src="https://files.catbox.moe/jaalzw.jpg">
+ <p>semoga panjang umur dan sehat terus yaa</p>
+  <div id="amplop" onclick="bukaSurat()">
+  💌
+  <p>klik amplopnya yaa</p>
+</div>
+
+<div id="surat" style="display: none;">
+  <h3>buat nadia,</h3>
+  <p>
+    Tulis surat panjang kamu di sini. Boleh banyak kalimat,
+    boleh cerita dari pertama kenal, boleh doa-doa.
+    Ini contoh aja, nanti kamu ganti pake kata-kata kamu sendiri.
+  </p>
+  <p>
+    Paragraf kedua di sini. Kalau mau ganti paragraf,
+    bikin tag p baru kayak ini.
+  </p>
+  <p>- dari aku</p>
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script>function buka() {
+    var pesan = document.getElementById("pesan"); if (pesan.style.display == "block") {pesan.style.display = "none";document.getElementById ("lagu").pause();} else {pesan.style.display = "block"; confetti(); document.getElementById ("lagu").play();}}
+    function bukaSurat() {document.getElementById("surat").style.display = "block"; document.getElementById("amplop").style.display = "none"; confetti();}
+  </script>
